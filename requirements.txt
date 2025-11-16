@@ -1,0 +1,12 @@
+streamlit
+folium
+streamlit-folium
+scikit-learn
+pandas
+joblib
+reportlab
+fpdf
+matplotlib
+seaborn
+requests
+python-dotenv
